@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Este es mi primera web</title>
+    <style>
+        body {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>hola soy Sofiane</h1>
+    
+    <img src="https://pizzeriacomet.com/wp-content/uploads/2020/05/kebab-brick.jpg" width="300" alt="Un kebab brick">
+</body>
+</html>
